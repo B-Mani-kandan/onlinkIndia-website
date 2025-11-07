@@ -10,12 +10,13 @@ const SeaFreightAbout = () => {
             01. LCL CORE
           </h4>
           <img
+            data-aos="zoom-in-right"
             src={seaFrieght}
             alt="Container transport"
             className="rounded-lg shadow-md self-end"
           />
         </div>
-        <div>
+        <div data-aos="zoom-in">
           <h2 className="text-2xl md:text-2xl font-bold font-serif text-gray-900 leading-snug mb-4">
             Navigating the World of Transportation Services: An Essential Guide
             for Modern Logistics.
@@ -39,7 +40,10 @@ const SeaFreightAbout = () => {
             </div>
           </div>
         </div>
-        <div className="flex flex-col gap-6 items-center">
+        <div
+          data-aos="zoom-in-left"
+          className="flex flex-col gap-6 items-center"
+        >
           <img
             src={oceanTrans_2}
             alt="Truck logistics"

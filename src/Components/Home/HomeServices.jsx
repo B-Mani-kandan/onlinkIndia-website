@@ -9,10 +9,11 @@ const services = [
     title: "OCEAN FREIGHT",
     image: ShipImage,
     ParaghTitle:
-      "Global Ocean Freight Solutions For Large And Small Shipments With Flexibility And Safety.",
+      "LCL Consolidation at the center of our comprehensive services",
     ParaghSub: "Worldwide Shipping",
     Paragh:
       "We specialize in reliable ocean freight forwarding, ensuring your goods reach international destinations securely, on schedule, and cost-effectively.",
+    link: "/Ocean-Freight-Services",
   },
   {
     id: "02",
@@ -23,6 +24,7 @@ const services = [
     ParaghSub: "Express Transport",
     Paragh:
       "Our air freight services prioritize speed and precision, offering express solutions with global coverage to keep your supply chain efficient.",
+    link: "/Air-Freight-Services",
   },
   {
     id: "03",
@@ -33,17 +35,18 @@ const services = [
     ParaghSub: "Special Handling",
     Paragh:
       "From industrial equipment to infrastructure materials, our team ensures secure transport with custom planning, safety protocols, and expert execution.",
+    link: "/Heavy-Lift-Cargo",
   },
 ];
 
 const HomeServices = () => {
   return (
-    <div className=" px-6 md:px-16 py-16 mt-15">
+    <div className=" px-6 md:px-16 py-16 mt-15 bg-[#04568c]">
       <div className="max-w-7xl mx-auto">
-        <h4 className="font-bold text-sm tracking-wide font-serif ">
+        <h4 className="font-bold text-sm tracking-wide text-white font-serif ">
           03. Our Services
         </h4>
-        <h2 className="text-2xl md:text-4xl font-serif font-bold mt-4 mb-10  leading-snug text-black">
+        <h2 className="text-2xl md:text-4xl text-white font-serif font-bold mt-4 mb-10  leading-snug ">
           Comprehensive Logistics Solutions Across Ocean, Air And Specialized
           Services.
         </h2>
@@ -52,10 +55,10 @@ const HomeServices = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-b border-gray-300 pb-12"
+              className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-b border-gray-300 pb-12 last:border-b-0"
             >
               <div className="flex flex-col space-y-4">
-                <h3 className="text-xl font-bold font-serif">
+                <h3 className="text-xl font-bold font-serif text-white">
                   {service.title}
                 </h3>
                 <img
@@ -66,18 +69,18 @@ const HomeServices = () => {
                 />
               </div>
               <div data-aos="fade-up" className="space-y-6">
-                <h4 className="font-bold font-serif text-lg leading-loose min-h-[60px]">
+                <h4 className="font-bold font-serif text-white text-lg leading-loose min-h-[60px]">
                   {service.ParaghTitle}
                 </h4>
                 <div>
-                  <span className="block font-serif font-bold  text-sm min-h-[20px]">
+                  <span className="block font-serif font-bold text-gray-300 text-sm min-h-[20px]">
                     {service.ParaghSub}
                   </span>
-                  <p className="mt-2 text-gray-400 max-w-lg min-h-[80px]">
+                  <p className="mt-2 text-gray-300 max-w-lg min-h-[80px]">
                     {service.Paragh}
                   </p>
                 </div>
-                <DynamicButton text={"Learn More"} />
+                <DynamicButton text={"Learn More"} to={service.link} />
               </div>
             </div>
           ))}

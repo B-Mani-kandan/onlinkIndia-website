@@ -16,7 +16,7 @@ export default function AboutVision_Mission() {
               className="rounded-xl shadow-lg w-80 h-60 object-cover"
             />
             <img
-              data-aos="fade-left"
+              data-aos="fade-up"
               src={Mission2}
               alt="Team"
               className="rounded-xl shadow-xl w-64 h-48 object-cover absolute -bottom-6 right-15 border-4 border-white"
@@ -35,17 +35,6 @@ export default function AboutVision_Mission() {
               and unwavering reliability—that empower our clients to thrive in
               global trade.
             </p>
-            <ul className="space-y-3">
-              {[
-                "Safe and reliable cargo movement worldwide.",
-                "Customer-focused and transparent services.",
-              ].map((item, i) => (
-                <li key={i} className="flex items-start gap-2 text-gray-700">
-                  <CheckCircle className="w-5 h-5 text-green-600 mt-1" />
-                  {item}
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mt-6 items-center">
@@ -58,24 +47,14 @@ export default function AboutVision_Mission() {
             </h2>
             <p className="text-gray-600 leading-relaxed mb-6">
               To be the most trusted, technology-enabled logistics
-              partner—breaking geographical boundaries and setting new
-              benchmarks in efficiency, transparency, and customer satisfaction.
+              partner—breaking geographical boundaries, elevating LCL
+              excellence, and setting new benchmarks in efficiency,
+              transparency, and customer satisfaction.
             </p>
-            <ul className="space-y-3">
-              {[
-                "Lead the industry with innovation.",
-                "Set global standards in logistics.",
-              ].map((item, i) => (
-                <li key={i} className="flex items-start gap-2 text-gray-700">
-                  <CheckCircle className="w-5 h-5 text-green-600 mt-1" />
-                  {item}
-                </li>
-              ))}
-            </ul>
           </div>
           <div className="relative w-full flex justify-center">
             <img
-              data-aos="fade-left"
+              data-aos="fade-up"
               src={Vission1}
               alt="Surveyor"
               className="rounded-xl shadow-lg w-80 h-60 object-cover"

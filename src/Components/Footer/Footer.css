@@ -1,5 +1,5 @@
 .footer {
-  margin-top: 4%;
+  border-top: 0.5px solid #f0efef;
   background-color: #04558c;
   color: #fffef0;
   overflow: hidden;
@@ -100,4 +100,13 @@
 .Inv-Logo a {
   text-decoration: none;
   color: #fff;
+  font-weight: 500;
+  font-size: 18px;
+}
+
+.CompanyName {
+  color: red;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: sans-serif;
 }

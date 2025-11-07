@@ -8,11 +8,11 @@ import { HeavyLiftImg } from "./HeavyLiftImg";
 const HeavyLift = () => {
   return (
     <div>
-      <HeavyLiftHome />
-      <HeavyLiftServices />
+      {/* <HeavyLiftHome /> */}
+      {/* <HeavyLiftServices /> */}
       <HeavyLiftProcess />
-      <HeavyLiftImg />
-      <HeavyLiftFAQ />
+      {/* <HeavyLiftImg /> */}
+      {/* <HeavyLiftFAQ /> */}
     </div>
   );
 };

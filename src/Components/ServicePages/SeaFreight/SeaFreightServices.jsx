@@ -56,14 +56,18 @@ export default function SeaFreightServices() {
             return (
               <div key={service.id} className=" p-6 rounded-2xl  transition">
                 <div
+                  data-aos="fade-right"
                   className={`w-12 h-12 flex items-center justify-center rounded-lg mb-4 ${service.bg}`}
                 >
                   <Icon className={`w-6 h-6 ${service.color}`} />
                 </div>
-                <h3 className="text-lg font-semibold font-serif text-gray-900">
+                <h3
+                  data-aos="fade-up"
+                  className="text-lg font-semibold font-serif text-gray-900"
+                >
                   {service.title}
                 </h3>
-                <p className="text-sm text-gray-600 mt-2">
+                <p data-aos="fade-up" className="text-sm text-gray-600 mt-2">
                   {service.description}
                 </p>
               </div>

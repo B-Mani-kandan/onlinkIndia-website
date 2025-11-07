@@ -1,23 +1,23 @@
-import {
-  FileCheck,
-  Warehouse,
-  PackageCheck,
-  HeartHandshake,
-} from "lucide-react";
-
 const HomeValueServices = () => {
   return (
     <section className="py-20 px-6 md:px-16 mt-10 bg-white">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-4">
-          <h4 className="font-bold text-sm tracking-wide font-serif">
-            04. Value Added Services
-          </h4>
-        </div>
-        <h2 className="text-3xl md:text-3xl font-bold font-serif leading-snug mb-12">
+        <h2 className="text-3xl md:text-3xl text-[#04568c] font-bold font-serif leading-snug mb-12">
           Enhancing Logistics With Value-Added Services
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <p
+          data-aos="fade-up"
+          className="text-gray-600 leading-relaxed text-justify"
+        >
+          Our Value-Added Services go beyond simple transportation to provide
+          complete supply chain solutions. These include customs brokerage,
+          Delivered Duty Paid (DDP) and Delivered Duty Unpaid (DDU) services,
+          multimodal transport integration, secure warehousing and distribution,
+          professional packaging and labeling, and comprehensive cargo insurance
+          coverage. Each service is tailored to enhance efficiency, minimize
+          risk, and deliver maximum value to our clients.
+        </p>
+        {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div
             data-aos="fade-right"
             className="bg-gray-100 p-6 rounded-xl hover:bg-[#04558c] transition-all duration-300 group"
@@ -36,7 +36,7 @@ const HomeValueServices = () => {
             </p>
           </div>
           <div
-            data-aos="fade-left"
+            data-aos="fade-right"
             className="bg-gray-100 p-6 rounded-xl hover:bg-[#04558c] transition-all duration-300 group"
           >
             <div className="w-16 h-16 flex items-center justify-center rounded-full border border-gray-300 bg-gray-100 mb-5">
@@ -89,7 +89,7 @@ const HomeValueServices = () => {
               shipping process.
             </p>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

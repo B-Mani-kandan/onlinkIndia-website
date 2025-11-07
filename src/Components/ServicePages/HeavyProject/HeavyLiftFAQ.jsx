@@ -43,8 +43,8 @@ export default function HeavyLiftFAQ() {
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         <div>
-          <h3 className="text-2xl font-bold  uppercase mb-3">
-            HeavyLift Project FAQs
+          <h3 className="text-2xl font-bold font-serif  mb-3">
+            Heavy Lift Project FAQ's
           </h3>
           <p className="text-gray-600 mb-6">
             We specialize in complex heavy-lift projects across industries like
@@ -61,7 +61,7 @@ export default function HeavyLiftFAQ() {
                 onClick={() => toggleFAQ(index)}
               >
                 <div className="flex justify-between items-center">
-                  <h4 className="text-sm font-semibold uppercase">
+                  <h4 className="text-sm font-semibold Capitalize">
                     {faq.question}
                   </h4>
                   <span className="text-2xl font-bold text-[#16a3e6]">

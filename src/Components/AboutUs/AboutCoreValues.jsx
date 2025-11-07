@@ -8,26 +8,25 @@ import {
 const services = [
   {
     title: "Customer Ownership",
-    description:
-      "We take full responsibility for every client’s success, treating their goals and achievements as our own journey.",
+    description: "We treat every client’s success as our own.",
     icon: <FaHandshake className="text-[#16a3e6] text-2xl" />,
   },
   {
     title: "Speed & Reliability",
     description:
-      "From port to final destination, we ensure dependable and timely operations with quick turnaround and reliable delivery.",
+      "From port to destination, we guarantee timely operations—destuffing within 20 hours of landing.",
     icon: <FaShippingFast className="text-[#16a3e6] text-2xl" />,
   },
   {
     title: "Single-Window Logistics",
     description:
-      "We provide integrated solutions that combine freight, warehousing, and customs services seamlessly under one comprehensive system.",
+      "A unified solution for all your freight and customs needs, under one roof.",
     icon: <FaWarehouse className="text-[#16a3e6] text-2xl" />,
   },
   {
     title: "Integrity & Respect",
     description:
-      "We uphold strong ethical standards, fostering fairness, dignity, and mutual respect in every business relationship we build.",
+      "Upholding the highest ethical standards and treating every stakeholder with dignity and fairness.",
     icon: <FaBalanceScale className="text-[#16a3e6] text-2xl" />,
   },
 ];

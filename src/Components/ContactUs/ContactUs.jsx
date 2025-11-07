@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { ArrowRight } from "lucide-react";
+import HR_CareerGrowth from "./HR_CareerGrowth";
 export default function ContactUs() {
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -62,7 +63,7 @@ export default function ContactUs() {
     <section className="bg-gray-50 py-16 px-6 md:px-20 mt-15">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
         <div>
-          <h2 className="text-5xl font-bold font-serif text-gray-900 mb-4">
+          <h2 className="md:text-5xl text-4xl font-bold font-serif text-[#04568c] mb-4">
             Get in — <br /> touch with us
           </h2>
           <p className="text-gray-600 mb-6">

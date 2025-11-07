@@ -3,22 +3,26 @@ import HeavyLift from "../../../assets/HeavyLift/HeavyLift.webp";
 
 export default function HeavyLiftHome() {
   return (
-    <section className="relative text-black font-sans md:mt-10 overflow-hidden">
+    <section className="relative text-black font-sans md:mt-10 mt-5 overflow-hidden">
       <div className="max-w-7xl mx-auto py-20 px-4 md:px-8 lg:px-16 relative">
-        {/* Top Section */}
         <div className="grid grid-cols-12 gap-6 items-start">
           <div className="col-span-12 lg:col-span-7">
-            <h1 className="uppercase font-extrabold leading-[1.1] text-4xl sm:text-5xl md:text-6xl lg:text-5xl">
-              <span className="text-black block">
-                <span className="text-[#16a3e6]">Heavy Lift</span> Solutions
+            <h1
+              data-aos="fade-right"
+              className=" font-serif font-black leading-tight text-3xl sm:text-4xl md:text-5xl lg:text-5xl text-balance"
+            >
+              <span className="block text-[#16a3e6]">
+                Project &amp; Heavy Lift Cargo
               </span>
-              <span className="block">Safe &amp; Reliable</span>
-              For Every<span className="text-[#16a3e6] "> Project</span>
+              Tailored Solutions for Oversized{" "}
+              <span className="text-[#16a3e6]">Shipments</span>
             </h1>
           </div>
 
-          {/* Review Card */}
-          <div className="col-span-12 lg:col-span-5 flex lg:justify-end lg:mt-0">
+          <div
+            data-aos="fade-left"
+            className="col-span-12 lg:col-span-5 flex lg:justify-end lg:mt-0"
+          >
             <div className="bg-[#16a3e6] text-white w-72 rounded-tr-xl rounded-bl-xl shadow-lg p-5">
               <div className="flex -space-x-2 mb-3">
                 <img
@@ -41,7 +45,7 @@ export default function HeavyLiftHome() {
                 </div>
               </div>
               <h4 className="font-extrabold text-lg font-serif">
-                10k+ Trusted Clients
+                1k+ Trusted Clients
               </h4>
               <p className="text-sm text-gray-300 mt-2 leading-snug">
                 Delivering lifting & transport services with top safety
@@ -59,7 +63,10 @@ export default function HeavyLiftHome() {
 
         <div className="grid grid-cols-12 gap-6 items-center mt-20">
           <div className="col-span-12 lg:col-span-6 relative">
-            <div className="bg-[#16a3e6] relative h-[340px] flex items-end bord justify-center p-6">
+            <div
+              data-aos="zoom-in"
+              className="bg-[#16a3e6] relative h-[340px] flex items-end bord justify-center p-6"
+            >
               <img
                 src={HeavyLift}
                 alt="heavy lift crane"
@@ -67,7 +74,7 @@ export default function HeavyLiftHome() {
               />
             </div>
           </div>
-          <div className="col-span-12 lg:col-span-6">
+          <div data-aos="fade-up" className="col-span-12 lg:col-span-6">
             <p className="text-gray-500 leading-relaxed">
               At HeavyLift Services, we provide advanced lifting and transport
               solutions that ensure efficiency, safety, and reliability across
@@ -76,7 +83,10 @@ export default function HeavyLiftHome() {
             </p>
 
             <div className="flex items-center gap-4 mt-8">
-              <DynamicButton text={"Get Started"} />
+              <DynamicButton
+                text={"Get Started"}
+                scrollTo="heavy-services-scroll"
+              />
             </div>
             <div className="flex md:gap-18 gap-5 mt-12">
               <div>

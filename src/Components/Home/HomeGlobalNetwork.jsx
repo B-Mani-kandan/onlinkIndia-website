@@ -396,9 +396,6 @@ const HomeGlobalNetwork = () => {
     <section className="relative bg-[#04558c] text-white py-20 px-6 md:px-16 overflow-hidden">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-12">
         <div>
-          <h4 className="font-bold text-sm font-serif tracking-wide">
-            06. Global Reach
-          </h4>
           <h2 className="text-3xl md:text-4xl font-bold font-serif mt-3 leading-snug">
             Bridging Businesses Across the World
           </h2>
@@ -409,7 +406,7 @@ const HomeGlobalNetwork = () => {
             ensure efficient routing, competitive rates, and consistent service
             quality across all regions.
           </p>
-          <div className="flex flex-wrap items-center gap-10 mt-10">
+          {/* <div className="flex flex-wrap items-center gap-10 mt-10">
             <div>
               <h3 className="text-3xl md:text-4xl font-bold text-white">50+</h3>
               <p className="text-gray-300 text-sm">Countries Served</p>
@@ -418,7 +415,7 @@ const HomeGlobalNetwork = () => {
               <h3 className="text-3xl md:text-4xl font-bold text-white">1M+</h3>
               <p className="text-gray-300 text-sm">Completed Annually</p>
             </div>
-          </div>
+          </div> */}
         </div>
         <div className="relative h-[400px] md:h-[500px] w-full">
           <World data={sampleArcs} globeConfig={globeConfig} />

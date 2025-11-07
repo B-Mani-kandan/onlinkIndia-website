@@ -1,22 +1,21 @@
-import React from "react";
 import HomeHeroSection from "./HomeHeroSection";
-import HomeAbout from "./HomeAbout";
-import HomeServices from "./HomeServices";
-import HomeValueServices from "./HomeValueServices";
-import IndustriesWeServe from "./IndustriesWeServe";
-import HomeGlobalNetwork from "./HomeGlobalNetwork";
-import HomeCSR from "./HomeCSR";
+// import HomeAbout from "./HomeAbout";
+// import HomeServices from "./HomeServices";
+// import HomeValueServices from "./HomeValueServices";
+// import IndustriesWeServe from "./IndustriesWeServe";
+// import HomeGlobalNetwork from "./HomeGlobalNetwork";
+// import Testimonials from "../Testimonials/Testimonials";
 
-const Home = () => {
+const Home = ({ onGlobeLoaded }) => {
   return (
     <div>
-      <HomeHeroSection />
-      <HomeAbout />
+      <HomeHeroSection onGlobeLoaded={onGlobeLoaded} />
+      {/* <HomeAbout />
       <HomeServices />
       <HomeValueServices />
       <IndustriesWeServe />
       <HomeGlobalNetwork />
-      <HomeCSR />
+      <Testimonials /> */}
     </div>
   );
 };

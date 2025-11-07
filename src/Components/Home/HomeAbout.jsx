@@ -10,17 +10,18 @@ const HomeAbout = () => {
   });
 
   return (
-    <div className="text-black px-6 md:px-16 py-16">
+    <div className="text-black px-6 md:px-16 py-16 about-scroll">
       <div
         data-aos="fade-up"
-        className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+        className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center "
       >
         <div>
-          <h4 className="font-bold text-sm tracking-wide font-serif">
+          <h4 className="font-bold text-sm text-[#04568c] tracking-wide font-serif">
             02. About Us
           </h4>
-          <h2 className="text-3xl md:text-4xl font-serif font-bold leading-snug mt-3">
-            Delivering Reliable, Cost Effective Logistics Solution
+          <h2 className="text-2xl md:text-3xl text-[#04568c] font-serif font-bold leading-snug mt-3">
+            Delivering Reliable, Cost Effective Logistics Solution Tailored to
+            Your Business Needs
           </h2>
           <p className="mt-6 text-gray-700 leading-relaxed">
             OneLink Logistics India Pvt. Ltd. is powered by a dynamic team of

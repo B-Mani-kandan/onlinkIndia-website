@@ -4,6 +4,7 @@ import "remixicon/fonts/remixicon.css";
 // import PFLLogo from "../../assets/HomeImages/PFLLogo.webp";
 import { Link } from "react-router-dom";
 import Logo from "../../assets/Common/Logo.webp";
+import { Contact } from "lucide-react";
 
 const NavBar = () => {
   const [showMenu, setShowMenu] = useState(false);
@@ -52,16 +53,30 @@ const NavBar = () => {
                 About Us
               </Link>
             </li>
+            <li>
+              <Link
+                to="/Services-Overview"
+                className="nav__link"
+                onClick={closeMenu}
+              >
+                Services Overview
+              </Link>
+            </li>
             <Dropdown
               title="Services"
               items={discoverItems}
               closeMenu={closeMenu}
             />
             <li>
-              <Link to="/Contact-Us" className="nav__link" onClick={closeMenu}>
-                Contact Us
+              <Link to="/Csr" className="nav__link" onClick={closeMenu}>
+                CSR
               </Link>
             </li>
+            <Dropdown
+              title="Contact Us"
+              items={contactItems}
+              closeMenu={closeMenu}
+            />
           </ul>
         </div>
       </nav>
@@ -132,9 +147,21 @@ const Dropdown = ({ title, items, closeMenu }) => {
 const discoverItems = [
   {
     links: [
-      { href: "/Ocean-Freight-Services", label: "Sea Freight" },
+      { href: "/Ocean-Freight-Services", label: "Ocean Freight" },
       { href: "/Air-Freight-Services", label: "Air Freight" },
       { href: "/Heavy-Lift-Cargo", label: "Heavy Lift Cargo" },
+      { href: "/Value-Added-Services", label: "Value-Added Services" },
+      { href: "/Industries-We-Serve", label: "Industries We Serve" },
+      { href: "/GlobalNetwork", label: "Global Network" },
+    ],
+  },
+];
+
+const contactItems = [
+  {
+    links: [
+      { href: "/HR-CarrerGrowth", label: "HR Carrer Growth" },
+      { href: "/Contact-Us", label: "Contact Us" },
     ],
   },
 ];

@@ -5,7 +5,6 @@ import Community from "../../assets/Common/Community.webp";
 const HomeCSR = () => {
   return (
     <div className="bg-white text-black px-6 md:px-20 lg:px-32 max-w-7xl mx-auto py-16 mt-15 font-sans">
-      <h4 className="font-bold text-sm tracking-wide font-serif">07. CSR</h4>
       <div
         data-aos="zoom-in"
         className="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-10"
@@ -32,7 +31,7 @@ const HomeCSR = () => {
           </p>
         </div>
         <div className="col-span-2">
-          <p className="text-gray-600 text-sm leading-relaxed max-w-2xl">
+          <p className="text-gray-600 text-sm leading-relaxed text-justify max-w-2xl">
             At One Link Logistic, we believe logistics is more than moving cargo
             — it’s about creating sustainable impact. Our CSR philosophy is
             built around community engagement, environmental responsibility, and
@@ -49,7 +48,10 @@ const HomeCSR = () => {
           </p>
         </div>
       </div>
-      <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div
+        data-aos="zoom-in"
+        className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 "
+      >
         <div className="overflow-hidden rounded-md">
           <img
             src={Buildings}

@@ -48,7 +48,7 @@ const AirFreightFeatures = () => {
   return (
     <section className="relative bg-[#04558c] text-white py-20 px-4 md:px-8 lg:px-16 overflow-hidden">
       <div className="absolute inset-0 bg-black/70 z-0"></div>
-      <div className="relative z-10 max-w-7xl mx-auto">
+      <div className="relative z-10 max-w-7xl mx-auto feature-scroll">
         <h4 className="font-bold text-sm tracking-wide !text-white mb-14 font-serif">
           02. Why Choose Us
         </h4>

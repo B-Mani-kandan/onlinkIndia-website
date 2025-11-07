@@ -1,19 +1,19 @@
-import SeaFreightAbout from "./SeaFreightAbout";
-import SeaFreightBentoGrid from "./SeaFreightBentoGrid";
-import { SeaFreightContact } from "./SeaFreightContact";
+// import SeaFreightAbout from "./SeaFreightAbout";
+// import SeaFreightBentoGrid from "./SeaFreightBentoGrid";
+// import { SeaFreightContact } from "./SeaFreightContact";
 import SeaFreightHome from "./SeaFreightHome";
-import SeaFreightServices from "./SeaFreightServices";
-import SeaFreightTimeline from "./SeaFreightTimeline";
+// import SeaFreightServices from "./SeaFreightServices";
+// import SeaFreightTimeline from "./SeaFreightTimeline";
 
 const SeaFreight = () => {
   return (
     <div>
       <SeaFreightHome />
-      <SeaFreightAbout />
+      {/* <SeaFreightAbout />
       <SeaFreightBentoGrid />
       <SeaFreightServices />
       <SeaFreightTimeline />
-      <SeaFreightContact />
+      <SeaFreightContact /> */}
     </div>
   );
 };

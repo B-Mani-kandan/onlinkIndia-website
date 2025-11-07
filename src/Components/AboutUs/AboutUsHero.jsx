@@ -50,9 +50,10 @@ export default function AboutUsHero() {
             </h4>
             <h2
               data-aos="fade-up"
-              className="text-4xl md:text-5xl font-bold leading-snug font-serif text-gray-900 mt-3 mb-4"
+              className="text-3xl md:text-4xl font-bold leading-snug font-serif text-gray-900 mt-3 mb-4"
             >
-              Crafting Excellence <br /> Together
+              Delivering Reliable, Cost Effective Logistics Solution Tailored to
+              Your Business Needs
             </h2>
             <p data-aos="zoom-in-up" className="text-gray-600 leading-relaxed">
               OneLink Logistics India Pvt. Ltd. is powered by a dynamic team of
@@ -74,12 +75,10 @@ export default function AboutUsHero() {
             </div>
           </div>
         </div>
-
-        <div className="bg-white py-12 px-4 mt-0 md:mt-15 text-center">
+        {/* <div className="bg-white py-12 px-4 mt-0 md:mt-15 text-center">
           <TextGenerateEffect words={words} />
-        </div>
-
-        <div
+        </div> */}
+        {/* <div
           ref={statsRef}
           className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8 text-center"
         >
@@ -91,7 +90,7 @@ export default function AboutUsHero() {
               <p className="text-gray-600 mt-3 text-sm">{stat.label}</p>
             </div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );

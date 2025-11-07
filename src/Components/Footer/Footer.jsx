@@ -75,7 +75,7 @@ const Footer = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Invoking Systems Pvt . Ltd
+                    <span className="CompanyName">I</span>nvosys
                   </a>
                 </div>
               </div>
